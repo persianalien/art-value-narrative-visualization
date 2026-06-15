@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>What Makes Art Valuable?</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main>
+      <section class="room hero-room" id="hero">
+        <div class="spotlight spotlight--hero"></div>
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Narrative Visualization Exhibition</p>
+          <h1>What Makes Art Valuable?</h1>
+          <p>We expected age.<br>The data told another story.</p>
+        </div>
+
+        <div class="hero-installation parallax-art reveal" data-speed="-0.07" aria-label="Three featured artworks">
+          <figure class="art-frame hero-art hero-art--left">
+            <img src="Cabbage Encompassing Earth  Philip Read.jpeg" alt="Cabbage Encompassing Earth by Philip Read" loading="eager">
+          </figure>
+          <figure class="art-frame hero-art hero-art--center">
+            <img src="Breeze Through the Grass  Julia Noffsinger Rogers.png" alt="Breeze Through the Grass by Julia Noffsinger Rogers" loading="eager">
+          </figure>
+          <figure class="art-frame hero-art hero-art--right">
+            <img src="Horizon Series, Wind Series  Frances Ashforth.jpg" alt="Horizon Series, Wind Series by Frances Ashforth" loading="eager">
+          </figure>
+        </div>
+      </section>
+
+      <section class="room expectation-room">
+        <div class="spotlight spotlight--left"></div>
+        <div class="expectation-stage reveal">
+          <p class="eyebrow">Room 1</p>
+          <h2>What We Thought Created Value</h2>
+          <div class="expectation-words">
+            <span>Age</span>
+            <span>Authenticity</span>
+            <span>History</span>
+          </div>
+        </div>
+        <figure class="art-frame quiet-art parallax-art reveal" data-speed="0.05">
+          <img src="Barbara Morgan Martha Graham Ekstasis.jpeg" alt="Martha Graham, Ekstasis by Barbara Morgan" loading="lazy">
+        </figure>
+      </section>
+
+      <section class="room crack-room">
+        <div class="room-heading reveal">
+          <p class="eyebrow">Room 2</p>
+          <h2>The First Crack</h2>
+        </div>
+        <div class="two-walls">
+          <div class="museum-wall reveal">
+            <h3>Older, Surprisingly Low</h3>
+            <article class="labeled-art">
+              <figure class="art-frame">
+                <img src="Barbara Morgan Martha Graham Ekstasis.jpeg" alt="Martha Graham, Ekstasis by Barbara Morgan" loading="lazy">
+              </figure>
+              <div class="wall-label">
+                <strong>Martha Graham, Ekstasis</strong>
+                <span>Barbara Morgan</span>
+                <span>1935 · 91 years old</span>
+                <span>Sold for $1</span>
+              </div>
+            </article>
+            <article class="labeled-art">
+              <figure class="art-frame">
+                <img src="Ivan Albright Follow Me.jpeg" alt="Follow Me by Ivan Albright" loading="lazy">
+              </figure>
+              <div class="wall-label">
+                <strong>Follow Me</strong>
+                <span>Ivan Albright</span>
+                <span>1941 · 85 years old</span>
+                <span>Sold for $1.50</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="museum-wall reveal">
+            <h3>Newer, Unexpectedly High</h3>
+            <article class="labeled-art">
+              <figure class="art-frame">
+                <img src="Steven Sorman Unheard of II.jpeg" alt="Unheard of II by Steven Sorman" loading="lazy">
+              </figure>
+              <div class="wall-label">
+                <strong>Unheard of II</strong>
+                <span>Steven Sorman</span>
+                <span>Post-War</span>
+                <span>Sold for $800</span>
+              </div>
+            </article>
+            <article class="labeled-art">
+              <figure class="art-frame">
+                <img src="Linda Besse Lion Cubs.jpeg" alt="Lion Cubs by Linda Besse" loading="lazy">
+              </figure>
+              <div class="wall-label">
+                <strong>Lion Cubs</strong>
+                <span>Linda Besse</span>
+                <span>Contemporary</span>
+                <span>Sold for $800</span>
+              </div>
+            </article>
+            <article class="labeled-art">
+              <figure class="art-frame">
+                <img src="T L Solien Fragments of Hope.jpeg" alt="Fragments of Hope by T L Solien" loading="lazy">
+              </figure>
+              <div class="wall-label">
+                <strong>Fragments of Hope</strong>
+                <span>T. L. Solien</span>
+                <span>1982 · 44 years old</span>
+                <span>Sold for $800</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="room evidence-room">
+        <div class="room-heading reveal">
+          <p class="eyebrow">Room 3</p>
+          <h2>The Evidence</h2>
+        </div>
+        <figure class="chart-frame evidence-frame reveal">
+          <div class="evidence-stat">
+            <strong id="correlation-label">0.0395</strong>
+            <span>Correlation between artwork age and auction price.</span>
+          </div>
+          <div id="scatterplot" class="scatterplot" role="img" aria-label="Age versus price scatterplot"></div>
+          <figcaption>Age does not predict value.</figcaption>
+        </figure>
+      </section>
+
+      <section class="room myth-room">
+        <div class="room-heading reveal">
+          <p class="eyebrow">Room 4</p>
+          <h2>A Walk Through Time</h2>
+          <p class="room-subtitle">Highest observed sale in each age room. Age creates rarity, but rarity does not create value.</p>
+        </div>
+        <div class="time-walk reveal" id="age-buckets" aria-label="Artwork age rooms with featured sale prices"></div>
+      </section>
+
+      <section class="room curator-room">
+        <div class="room-heading reveal">
+          <p class="eyebrow">Research Room</p>
+          <h2>The Curator's Desk</h2>
+          <p class="room-subtitle">If age does not explain value, what does?</p>
+        </div>
+        <p class="curator-prompt reveal">Explore the archive. Which categories appear most often among the most expensive artworks?</p>
+        <div class="curator-desk reveal">
+          <aside class="curator-controls" aria-label="Curator desk controls">
+            <div class="control-group">
+              <span>Analyze by</span>
+              <div class="segment-control" id="curator-analyze">
+                <button type="button" class="is-active" data-value="period">Period</button>
+                <button type="button" data-value="movement">Movement</button>
+                <button type="button" data-value="age_bucket">Age Bucket</button>
+              </div>
+            </div>
+            <div class="control-group">
+              <span>Metric</span>
+              <div class="segment-control metric-control" id="curator-metric">
+                <button type="button" class="is-active" data-value="top20_share">Top 20% share</button>
+                <button type="button" data-value="median">Median price</button>
+                <button type="button" data-value="average">Average price</button>
+              </div>
+            </div>
+            <div class="control-group">
+              <span>Minimum group size</span>
+              <div class="segment-control min-size-control" id="curator-min-size">
+                <button type="button" data-value="1">1+</button>
+                <button type="button" data-value="5">5+</button>
+                <button type="button" class="is-active" data-value="10">10+</button>
+                <button type="button" data-value="20">20+</button>
+              </div>
+            </div>
+            <label class="curator-search">
+              <span>Search</span>
+              <input id="curator-search" type="search" placeholder="Artist or title">
+            </label>
+            <details class="advanced-filters">
+              <summary>Advanced Filters</summary>
+              <div class="curator-filter-grid">
+                <label>
+                  <span>Period</span>
+                  <select id="curator-period"></select>
+                </label>
+                <label>
+                  <span>Movement</span>
+                  <select id="curator-movement"></select>
+                </label>
+                <label>
+                  <span>Age</span>
+                  <select id="curator-age"></select>
+                </label>
+                <label>
+                  <span>Signature</span>
+                  <select id="curator-signed"></select>
+                </label>
+              </div>
+            </details>
+          </aside>
+          <div class="curator-chart-panel">
+            <p class="curator-sample-note" id="curator-sample-note">Showing categories with at least 10 artworks.</p>
+            <div class="curator-chart" id="curator-chart" aria-live="polite"></div>
+            <div class="curator-insight" id="curator-insight"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="room pre-archive-room">
+        <div class="pre-archive-message reveal">
+          <p class="eyebrow">Before leaving</p>
+          <h2>Explore the records yourself.</h2>
+        </div>
+      </section>
+
+      <section class="room archive-room">
+        <div class="room-heading reveal">
+          <p class="eyebrow">Archive Room</p>
+          <h2>Explore the Auction Wall</h2>
+          <p class="room-subtitle">Browse the records without leaving the exhibition.</p>
+        </div>
+        <div class="archive-console reveal">
+          <div class="archive-tools" aria-label="Auction archive filters">
+            <label>
+              <span>Search</span>
+              <input id="archive-search" type="search" placeholder="Artist or title">
+            </label>
+            <label>
+              <span>Period</span>
+              <select id="filter-period"></select>
+            </label>
+            <label>
+              <span>Movement</span>
+              <select id="filter-movement"></select>
+            </label>
+            <label>
+              <span>Signature</span>
+              <select id="filter-signed"></select>
+            </label>
+            <label>
+              <span>Age</span>
+              <select id="filter-age"></select>
+            </label>
+            <label>
+              <span>Price</span>
+              <select id="filter-tier"></select>
+            </label>
+            <label>
+              <span>Sort</span>
+              <select id="archive-sort">
+                <option value="highest">Highest price</option>
+                <option value="lowest">Lowest price</option>
+                <option value="oldest">Oldest</option>
+                <option value="newest">Newest</option>
+              </select>
+            </label>
+          </div>
+          <div class="archive-status">
+            <span id="archive-count">0 artworks visible</span>
+          </div>
+          <div class="auction-wall" id="auction-wall" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="room cluster-room">
+        <div class="room-heading reveal">
+          <p class="eyebrow">Room 5</p>
+          <h2>What The Market Rewards</h2>
+          <p class="room-subtitle">If age does not explain value, what does?</p>
+        </div>
+        <div class="reward-panels reveal">
+          <article class="reward-panel">
+            <span>Period</span>
+            <strong>Post-War</strong>
+            <p>Post-War works are strongly overrepresented in the expensive tier.</p>
+            <em>Period matters.</em>
+          </article>
+          <article class="reward-panel">
+            <span>Movement</span>
+            <strong>Expressionism</strong>
+            <p>Expressionism appears nearly twice as often among high-value artworks.</p>
+            <em>Movement matters.</em>
+          </article>
+          <article class="reward-panel">
+            <span>Reputation</span>
+            <strong>Repeat Artists</strong>
+            <p>A small group of repeat artists appears again and again in the expensive tier.</p>
+            <em>Recognition matters.</em>
+          </article>
+        </div>
+      </section>
+
+      <section class="room attention-room">
+        <div class="room-heading reveal">
+          <p class="eyebrow">Room 6</p>
+          <h2>Attention Creates Value</h2>
+          <p class="room-subtitle">Who actually captures value?</p>
+        </div>
+        <div class="contrast-pair attention-contrast reveal">
+          <article class="contrast-art">
+            <figure class="art-frame">
+              <img src="Yosemite Valley with Native American Encampment.jpg" alt="Yosemite Valley with Native American Encampment by Hiram Reynolds Bloomer" loading="lazy">
+            </figure>
+            <div class="wall-label">
+              <strong>Yosemite Valley with Native American Encampment</strong>
+              <span>149 years old</span>
+              <span>Sold for $20</span>
+            </div>
+          </article>
+          <div class="contrast-center">
+            <strong>125 years younger</strong>
+            <span>40x more valuable</span>
+            <em>The market is not a clock.</em>
+          </div>
+          <article class="contrast-art">
+            <figure class="art-frame">
+              <img src="Steven Sorman Unheard of II.jpeg" alt="Unheard of II by Steven Sorman" loading="lazy">
+            </figure>
+            <div class="wall-label">
+              <strong>Unheard of II</strong>
+              <span>24 years old</span>
+              <span>Sold for $800</span>
+            </div>
+          </article>
+        </div>
+        <div class="attention-installation reveal" id="concentration-visual" aria-label="Top 20 percent hold 80.7 percent of total value"></div>
+      </section>
+
+      <section class="room final-room">
+        <div class="final-art-bg" aria-hidden="true">
+          <img src="Horizon Series, Wind Series  Frances Ashforth.jpg" alt="">
+        </div>
+        <div class="final-reveal reveal">
+          <h2><span>Art Does Not Age Into Value.</span><span>It Is Narrated Into Value.</span></h2>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+    <script src="data/art_story_data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

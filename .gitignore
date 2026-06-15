@@ -1,0 +1,12 @@
+0613AIGC_Ali/
+0613AIGC_ali/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.mov
+*.mp4
+*.m4v
+*.avi
+*.webm
+Applicatio.pdf

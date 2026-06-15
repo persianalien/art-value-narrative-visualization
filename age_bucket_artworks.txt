@@ -1,0 +1,464 @@
+Representative Artworks by Age Bucket
+============================================
+Dataset: dataset/artDataset.csv
+Current year used for age: 2026
+
+
+================================================================================
+AGE BUCKET: <25
+================================================================================
+Artworks in bucket: 269
+
+Top 5 artworks by price
+--------------------------
+
+1. Unheard of II
+   Artist: Steven Sorman
+   Year: 2002
+   Artwork age: 24 years
+   Price: $800.00
+   Movement: Abstract
+   Period: Contemporary
+
+2. Lion Cubs
+   Artist: Linda Besse
+   Year: 2002
+   Artwork age: 24 years
+   Price: $800.00
+   Movement: Realism
+   Period: Contemporary
+
+3. Solitary Oak
+   Artist: Susan Hall
+   Year: 2012
+   Artwork age: 14 years
+   Price: $800.00
+   Movement: Realism
+   Period: Contemporary
+
+4. Juicy Little Passion #6
+   Artist: Paul Henry Ramirez
+   Year: 2005
+   Artwork age: 21 years
+   Price: $800.00
+   Movement: Abstract
+   Period: Contemporary
+
+5. Horizon Series, Wind Series 4
+   Artist: Frances Ashforth
+   Year: 2011
+   Artwork age: 15 years
+   Price: $800.00
+   Movement: Expressionism
+   Period: Contemporary
+
+Bottom 5 artworks by price
+-----------------------------
+
+1. The Inventor
+   Artist: John Bankston
+   Year: 2012
+   Artwork age: 14 years
+   Price: $1.00
+   Movement: Pop Art
+   Period: Contemporary
+
+2. In the Grass - Cheetah
+   Artist: Linda Besse
+   Year: 2005
+   Artwork age: 21 years
+   Price: $1.00
+   Movement: Realism
+   Period: Contemporary
+
+3. Looking for Game
+   Artist: Grant Hacking
+   Year: 2010
+   Artwork age: 16 years
+   Price: $1.20
+   Movement: Realism
+   Period: Contemporary
+
+4. Untitled (Screen)
+   Artist: Carter Mull
+   Year: 2006 - 2007
+   Artwork age: 20 years
+   Price: $1.20
+   Movement: Abstract Expressionism
+   Period: Contemporary
+
+5. Grateful Dead Afro Cat Show
+   Artist: Devin Troy Strother
+   Year: 2021
+   Artwork age: 5 years
+   Price: $1.25
+   Movement: Pop Art
+   Period: Contemporary
+
+
+================================================================================
+AGE BUCKET: 25-50
+================================================================================
+Artworks in bucket: 287
+
+Top 5 artworks by price
+--------------------------
+
+1. Untitled (3 Figures)
+   Artist: Mary Frank
+   Year: 1993
+   Artwork age: 33 years
+   Price: $995.00
+   Movement: Abstract
+   Period: Post-War
+
+2. Killyan Kill, Afternoon
+   Artist: Fred Mitchell
+   Year: 1985
+   Artwork age: 41 years
+   Price: $995.00
+   Movement: Expressionism
+   Period: Post-War
+
+3. Day Box
+   Artist: Mariann Loveland-Miller
+   Year: 1983
+   Artwork age: 43 years
+   Price: $995.00
+   Movement: Surrealism
+   Period: Post-War
+
+4. Cabbage Encompassing Earth
+   Artist: Philip Read
+   Year: 1990 - 1999
+   Artwork age: 36 years
+   Price: $900.00
+   Movement: Surrealism
+   Period: Post-War
+
+5. L'Empreinte Digitale (Blue)
+   Artist: César
+   Year: 1991
+   Artwork age: 35 years
+   Price: $900.00
+   Movement: Nouveau Réalisme
+   Period: Contemporary
+
+Bottom 5 artworks by price
+-----------------------------
+
+1. Explorer
+   Artist: Justine Kurland
+   Year: 2000
+   Artwork age: 26 years
+   Price: $1.00
+   Movement: Realism
+   Period: Contemporary
+
+2. Place, 4-17
+   Artist: Jennifer Reeves
+   Year: 1997
+   Artwork age: 29 years
+   Price: $1.00
+   Movement: Conceptual
+   Period: Post-War
+
+3. Asana II
+   Artist: ROBERT KELLY
+   Year: 1989
+   Artwork age: 37 years
+   Price: $1.20
+   Movement: Abstract
+   Period: Post-War
+
+4. Juniper
+   Artist: T. L. Solien
+   Year: 1986
+   Artwork age: 40 years
+   Price: $1.27
+   Movement: Abstract
+   Period: Contemporary
+
+5. No 245
+   Artist: Christopher Olav Jenssen
+   Year: 1985
+   Artwork age: 41 years
+   Price: $1.27
+   Movement: Abstract
+   Period: Contemporary
+
+
+================================================================================
+AGE BUCKET: 50-75
+================================================================================
+Artworks in bucket: 94
+
+Top 5 artworks by price
+--------------------------
+
+1. High Derricks
+   Artist: Antonio Frasconi
+   Year: 1954
+   Artwork age: 72 years
+   Price: $800.00
+   Movement: Expressionism
+   Period: Post-War
+
+2. Bayard-Condict Building
+   Artist: Richard Haas
+   Year: 1970
+   Artwork age: 56 years
+   Price: $800.00
+   Movement: Traditional
+   Period: Post-War
+
+3. Indian Horses
+   Artist: Carl Roters
+   Year: 1971
+   Artwork age: 55 years
+   Price: $800.00
+   Movement: Realism
+   Period: Post-War
+
+4. Still Life With Lumber
+   Artist: Stephen Neil Lorber
+   Year: 1975
+   Artwork age: 51 years
+   Price: $800.00
+   Movement: Realism
+   Period: Post-War
+
+5. Spotted Salamander
+   Artist: Jack Beal
+   Year: 1973
+   Artwork age: 53 years
+   Price: $800.00
+   Movement: Expressionism
+   Period: Post-War
+
+Bottom 5 artworks by price
+-----------------------------
+
+1. Metamorphising/Spectrum
+   Artist: David Roth
+   Year: Circa 1971
+   Artwork age: 55 years
+   Price: $1.27
+   Movement: Geometric Abstraction
+   Period: Post-War
+
+2. On The Bowery Number 32
+   Artist: Richard Smith
+   Year: Circa 1964
+   Artwork age: 62 years
+   Price: $1.27
+   Movement: Pop Art
+   Period: Contemporary
+
+3. Rolph Series
+   Artist: Gary Bower
+   Year: 1970
+   Artwork age: 56 years
+   Price: $1.27
+   Movement: Geometric Abstraction
+   Period: Contemporary
+
+4. Untitled #123
+   Artist: Porfirio Di Donna
+   Year: 1975
+   Artwork age: 51 years
+   Price: $1.27
+   Movement: Abstract
+   Period: Contemporary
+
+5. Untitled
+   Artist: Tony King
+   Year: 1975
+   Artwork age: 51 years
+   Price: $1.27
+   Movement: Geometric Abstraction
+   Period: Post-War
+
+
+================================================================================
+AGE BUCKET: 75-100
+================================================================================
+Artworks in bucket: 26
+
+Top 5 artworks by price
+--------------------------
+
+1. Gas Station With Tree
+   Artist: Konrad Cramer
+   Year: 1931
+   Artwork age: 95 years
+   Price: $800.00
+   Movement: Realism
+   Period: Modern
+
+2. Laurie Douglas Horbach
+   Artist: George Platt Lynes
+   Year: 1944
+   Artwork age: 82 years
+   Price: $600.00
+   Movement: Realism
+   Period: Modern
+
+3. Kate Lawson
+   Artist: George Platt Lynes
+   Year: 1935
+   Artwork age: 91 years
+   Price: $600.00
+   Movement: Realism
+   Period: Modern
+
+4. Across the Restaurant at Le Grand Vefour, Barbara Mullen, Harper's Bazaar, Paris [Dress by Jacques Fath]
+   Artist: Lillian Bassman
+   Year: 1949
+   Artwork age: 77 years
+   Price: $50.00
+   Movement: Realism
+   Period: Post-War
+
+5. Divers, Paris
+   Artist: George Hoyningen-Huene
+   Year: 1930
+   Artwork age: 96 years
+   Price: $25.00
+   Movement: Realism
+   Period: Modern
+
+Bottom 5 artworks by price
+-----------------------------
+
+1. Martha Graham, Ekstasis
+   Artist: Barbara Morgan
+   Year: 1935
+   Artwork age: 91 years
+   Price: $1.00
+   Movement: Performance Art
+   Period: Modern
+
+2. Follow Me
+   Artist: Ivan Albright
+   Year: 1948
+   Artwork age: 78 years
+   Price: $1.80
+   Movement: Realism
+   Period: Modern
+
+3. Martha Graham,  Ekstasis
+   Artist: Barbara Morgan
+   Year: 1935
+   Artwork age: 91 years
+   Price: $2.00
+   Movement: Performance Art
+   Period: Modern
+
+4. Martha Graham, Satyric Festival Song
+   Artist: Barbara Morgan
+   Year: 1940
+   Artwork age: 86 years
+   Price: $2.00
+   Movement: Performance Art
+   Period: Modern
+
+5. Shell and Driftwood
+   Artist: Ruth Bernhard
+   Year: 1943
+   Artwork age: 83 years
+   Price: $2.00
+   Movement: Realism
+   Period: Modern
+
+
+================================================================================
+AGE BUCKET: >100
+================================================================================
+Artworks in bucket: 11
+
+Top 5 artworks by price
+--------------------------
+
+1. Yosemite Valley with Native American Encampment
+   Artist: Hiram Reynolds Bloomer
+   Year: Circa 1877
+   Artwork age: 149 years
+   Price: $20.00
+   Movement: Realism
+   Period: 19th Century
+
+2. A Forest Walk in Autumn
+   Artist: Carl (Christian Edvard Otto) Carlsen
+   Year: 1892
+   Artwork age: 134 years
+   Price: $19.20
+   Movement: Impressionism
+   Period: 19th Century
+
+3. Billboard
+   Artist: Guy Pène Du Bois
+   Year: 1920
+   Artwork age: 106 years
+   Price: $12.00
+   Movement: Realism
+   Period: Modern
+
+4. Boating, Early Autumn
+   Artist: Joseph Rusling Meeker
+   Year: 1877
+   Artwork age: 149 years
+   Price: $12.00
+   Movement: Realism
+   Period: 19th Century
+
+5. Portfolio III
+   Artist: RALPH STEINER
+   Year: 1921 - 1929
+   Artwork age: 105 years
+   Price: $6.50
+   Movement: Realism
+   Period: Modern
+
+Bottom 5 artworks by price
+-----------------------------
+
+1. New Mexico
+   Artist: Arnold Genthe
+   Year: Circa 1900
+   Artwork age: 126 years
+   Price: $1.50
+   Movement: Realism
+   Period: Modern
+
+2. River Scene
+   Artist: George Pearse Ennis
+   Year: Circa 1925
+   Artwork age: 101 years
+   Price: $1.90
+   Movement: Impressionism
+   Period: Modern
+
+3. Drawings of a Pendant and Comb
+   Artist: RENÉ LALIQUE
+   Year: 1890 - 1899
+   Artwork age: 136 years
+   Price: $2.25
+   Movement: Art Nouveau
+   Period: 19th Century
+
+4. Horse In A Stable
+   Artist: Albert Clark &amp; Son
+   Year: 1894
+   Artwork age: 132 years
+   Price: $3.00
+   Movement: Traditional
+   Period: 19th Century
+
+5. Morning on the Brandywine
+   Artist: Edmund Darch Lewis
+   Year: 1896
+   Artwork age: 130 years
+   Price: $5.00
+   Movement: Realism
+   Period: 19th Century

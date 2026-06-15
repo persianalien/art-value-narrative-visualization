@@ -1,0 +1,727 @@
+
+================================================================================
+Loading Dataset
+================================================================================
+Loaded priced artworks: 754
+Current year used for age: 2026
+
+Interpretation: The working question is: if age is weak, do signature, condition, artist, movement, or period explain value better?
+
+================================================================================
+1. Signed Flag Analysis
+================================================================================
+             count average_price median_price  top_tier_count top_tier_rate
+signed_flag                                                                
+Signed         601       $208.65        $8.00             114        18.97%
+Unsigned       153       $142.26        $3.50              17        11.11%
+
+Interpretation: Signed works have a 128.90% median-price lift over unsigned works. This suggests signature helps explain the typical work, but top-tier rate shows whether it explains the elite tail.
+
+================================================================================
+2. Condition Analysis
+================================================================================
+                                                                                                                                                                                                                          count average_price median_price total_value
+condition_clean                                                                                                                                                                                                                                                       
+This work is in overall good condition.There is a small abrasion center left.                                                                                                                                                 1       $995.00      $995.00     $995.00
+There is minor frame abrasion along the extreme edges.Under UV: The work retains an uneven varnish and there are no signs of inpainting or previous restoration.                                                              1       $900.00      $900.00     $900.00
+This work is in overall good condition.Moderate wear to frame, more pronounced at corners.Slight marks to canvas.                                                                                                             1       $900.00      $900.00     $900.00
+This work is in good condition.Not examined out of frame.                                                                                                                                                                     4       $846.25      $897.50   $3,385.00
+Artwork not examined outside of frame.Minor rippling to paper.Minor surface wear to frame.                                                                                                                                    1       $800.00      $800.00     $800.00
+No apparent signs of damage to artwork.Not examined out of frame.Frame with minor wear.                                                                                                                                       1       $800.00      $800.00     $800.00
+No apparent signs of damage to artwork.Not examined out of frame.Overmat with several wrinkles.Frame with minor wear.                                                                                                         1       $800.00      $800.00     $800.00
+Not examined out of frame. Minor creasing.                                                                                                                                                                                    1       $800.00      $800.00     $800.00
+Not examined outside of frame.No obvious damage to artwork.                                                                                                                                                                   1       $800.00      $800.00     $800.00
+The work is in original condition. Under UV: there are no signs of inpainting or previous restoration.                                                                                                                        1       $800.00      $800.00     $800.00
+There is frame abrasion with associated losses in the extreme outer corners. Under UV: The work retains an uneven varnish.                                                                                                    1       $800.00      $800.00     $800.00
+This work is in good condition overall.Artwork not examined outside of frame.Minor rippling and discoloration to paper.                                                                                                       1       $800.00      $800.00     $800.00
+This work is in good condition with no obvious damage to the artwork.Not examined outside of frame.                                                                                                                           1       $800.00      $800.00     $800.00
+This work is in good condition.Artwork not examined outside of frame.Minor discoloration to paper edges.Pin holes at corners of paper from previous hanging.Minor rippling of paper.Minor surface wear to frame.              1       $800.00      $800.00     $800.00
+This work is in good condition.Artwork not examined outside of frame.Minor rippling of paper.Minor surface wear to frame.                                                                                                     1       $800.00      $800.00     $800.00
+This work is in good condition.Artwork not examined outside of frame.Minor rippling to paper.Minor surface wear to frame.                                                                                                     1       $800.00      $800.00     $800.00
+This work is in good condition.Artwork not examined outside of frame.No obvious signs of wear to artwork.Minimal signs of wear to frame.                                                                                      1       $800.00      $800.00     $800.00
+This work is in good condition.Artwork not examined outside of frame.No obvious signs of wear to artwork.Minor scuffs to plexiglass at bottom.Minimal signs of wear to frame.                                                 1       $800.00      $800.00     $800.00
+This work is in good condition.Artwork not examined outside of frame.No obvious signs of wear to artwork.Paint drip on inside of glass frame.                                                                                 1       $800.00      $800.00     $800.00
+This work is in good condition.Artwork not examined outside of frame.No obvious signs of wear to artwork.Scuffs and marks to wood frame, more significant wear at top right corner.Surface wear to plexiglass and frame.      1       $800.00      $800.00     $800.00
+This work is in good condition.Artwork not examined outside of frame.Not obvious signs of wear to artwork.Some surface scratches to plexiglass.Minimal surface wear to frame.                                                 1       $800.00      $800.00     $800.00
+This work is in good condition.Artwork not examined outside of frame.Small pinholes in all four corners.Light smudges to mat.                                                                                                 1       $800.00      $800.00     $800.00
+This work is in good condition.Artwork not inspected out of frame.Scratching to plexiglass.Adhesive on frame.Light wear to frame.                                                                                             1       $800.00      $800.00     $800.00
+This work is in good condition.Artwork not inspected out of frame.Scuffs, marks and dents to frame.                                                                                                                           1       $800.00      $800.00     $800.00
+This work is in good condition.Minor wear to finish.Back is lined with paper that is unaffixed in some areas.                                                                                                                 1       $800.00      $800.00     $800.00
+This work is in good condition.Not examined out of frame.A few minor marks to finish on frame.Pencil and marker inscription at back of frame.                                                                                 1       $800.00      $800.00     $800.00
+This work is in good condition.Not examined out of frame.Discoloration to edges of paper.Yellowing to background paper.                                                                                                       2       $800.00      $800.00   $1,600.00
+This work is in good condition.Not examined out of frame.Discoloration to edges of paper.Yellowing to background paper.Separation of frame at corner and crack to frame.                                                      1       $800.00      $800.00     $800.00
+This work is in good condition.Not examined out of frame.Horizontal adhesive residue mark across the top of the image.Scattered surface scratches to plexiglass.                                                              1       $800.00      $800.00     $800.00
+This work is in good condition.Not examined out of frame.Minor indentations to sheet.Soiling to edges of frame.                                                                                                               1       $800.00      $800.00     $800.00
+
+Interpretation: Among repeated condition descriptions, 'This work is in good condition.Not examined out of frame.' has the highest median price. If condition labels are mostly long prose, they may be less explanatory than artist or movement.
+
+================================================================================
+3. Artist Repeatability
+================================================================================
+Artists with consistently high prices, minimum 3 artworks:
+                     count average_price median_price std_price min_price max_price coefficient_of_variation price_range
+artist_clean                                                                                                            
+Gregory Crane            3       $800.00      $800.00     $0.00   $800.00   $800.00                     0.00       $0.00
+Joe Tilson               3       $800.00      $800.00     $0.00   $800.00   $800.00                     0.00       $0.00
+June Redfern             3       $800.00      $800.00     $0.00   $800.00   $800.00                     0.00       $0.00
+Kate Whiteford           3       $800.00      $800.00     $0.00   $800.00   $800.00                     0.00       $0.00
+MICHAEL MAZUR            3       $800.00      $800.00     $0.00   $800.00   $800.00                     0.00       $0.00
+Stephanie Snider         3       $800.00      $800.00     $0.00   $800.00   $800.00                     0.00       $0.00
+Steven Sorman            4       $800.00      $800.00     $0.00   $800.00   $800.00                     0.00       $0.00
+Susana Solano            3       $800.00      $800.00     $0.00   $800.00   $800.00                     0.00       $0.00
+Antonio Frasconi         3       $760.00      $800.00    $69.28   $680.00   $800.00                     0.09     $120.00
+T.L. Solien              6       $666.92      $800.00   $325.99     $1.50   $800.00                     0.49     $798.50
+Marcia Scanlon           4       $600.38      $800.00   $399.25     $1.50   $800.00                     0.67     $798.50
+Richard Haas             3       $533.83      $800.00   $461.01     $1.50   $800.00                     0.86     $798.50
+Stephen Neil Lorber      3       $533.83      $800.00   $461.01     $1.50   $800.00                     0.86     $798.50
+Mary Jo Vath             4       $570.38      $740.00   $383.45     $1.50   $800.00                     0.67     $798.50
+Linda Besse              3       $500.33      $700.00   $435.32     $1.00   $800.00                     0.87     $799.00
+
+Artists whose prices vary wildly, minimum 3 artworks:
+                     count average_price median_price std_price min_price max_price coefficient_of_variation price_range
+artist_clean                                                                                                            
+Grant Hacking            8       $189.93        $4.00   $346.72     $1.20   $800.00                     1.83     $798.80
+Billy Sullivan           3       $267.67        $1.50   $461.01     $1.50   $800.00                     1.72     $798.50
+Mary Frank               3       $333.03        $2.50   $573.28     $1.59   $995.00                     1.72     $993.40
+John Baldessari          6        $32.50       $14.50    $47.14     $4.00   $128.00                     1.45     $124.00
+Biff Elrod               4        $24.25        $8.25    $33.89     $5.50    $75.00                     1.40      $69.50
+Linda Besse              3       $500.33      $700.00   $435.32     $1.00   $800.00                     0.87     $799.00
+Richard Haas             3       $533.83      $800.00   $461.01     $1.50   $800.00                     0.86     $798.50
+Stephen Neil Lorber      3       $533.83      $800.00   $461.01     $1.50   $800.00                     0.86     $798.50
+Ed  Ruscha               8        $19.31       $17.50    $14.69     $2.50    $50.00                     0.76      $47.50
+Cindy  Sherman           7        $20.14       $12.00    $15.30    $10.00    $42.50                     0.76      $32.50
+Mary Jo Vath             4       $570.38      $740.00   $383.45     $1.50   $800.00                     0.67     $798.50
+Marcia Scanlon           4       $600.38      $800.00   $399.25     $1.50   $800.00                     0.67     $798.50
+Kim Gottlieb Walker      7         $3.71        $3.00     $2.34     $2.50     $9.00                     0.63       $6.50
+Russell Young           17        $13.68       $15.00     $7.68     $2.70    $32.00                     0.56      $29.30
+T.L. Solien              6       $666.92      $800.00   $325.99     $1.50   $800.00                     0.49     $798.50
+
+Interpretation: Gregory Crane looks like a repeatable high-value artist, while Grant Hacking shows the widest price instability. Artist can explain value, but not always in the same way: some names are steady premiums, others are volatile brands.
+
+================================================================================
+4. Movement + Period Interaction
+================================================================================
+Highest price-producing movement x period combinations:
+                                                    count average_price median_price
+movement_clean                        period_clean                                  
+Nouveau Réalisme                      Contemporary      4       $850.00      $850.00
+Traditional                           Post-War          3       $533.83      $800.00
+Conceptual                            Post-War         12       $468.08      $800.00
+Geometric Abstraction                 Modern            1       $680.00      $680.00
+Pop Art                               Modern            1       $680.00      $680.00
+Organic/Biomorphic Abstraction        Contemporary      5       $410.75      $680.00
+Abstract                              Modern            5       $408.51      $680.00
+[missing movement]                    Post-War          2       $401.12      $401.12
+Abstract Expressionism                Post-War          4        $33.75       $30.00
+Baroque                               Contemporary      1        $28.50       $28.50
+Cubism                                Post-War          1        $25.00       $25.00
+Feminist Art                          Post-War          2        $25.00       $25.00
+Surrealism                            Contemporary      9       $361.98       $24.00
+Social Realism                        Contemporary      3        $14.33       $18.00
+Realism                               Contemporary     52       $248.30       $17.00
+Social Realism                        Post-War          1        $15.00       $15.00
+[missing movement]                    Contemporary      1        $15.00       $15.00
+Street Art                            Contemporary      3        $14.00       $14.00
+Impressionism                         19th Century      2        $10.90       $10.90
+Expressionism                         Contemporary     26       $221.71       $10.00
+Conceptual                            Contemporary     61        $64.28       $10.00
+Realism                               19th Century      7        $13.11       $10.00
+Photorealism                          Contemporary      4        $40.88        $9.50
+Art Deco                              Modern            1         $9.50        $9.50
+Abstract Expressionism                Contemporary     12        $13.01        $9.29
+Abstract                              Post-War         42       $360.44        $8.75
+Environmental Art                     Contemporary      3         $6.67        $8.00
+Neo-Expressionism                     Contemporary      1         $7.55        $7.55
+Traditional                           19th Century      2         $7.50        $7.50
+Punk, Young British Artists, Abstract Contemporary      1         $7.00        $7.00
+
+Interpretation: Among combinations with at least 3 artworks, Nouveau Réalisme + Contemporary has the strongest median price. This interaction may explain value better than age alone.
+
+================================================================================
+5. Top 5% Investigation
+================================================================================
+Top 5% cutoff: $800.00
+Top 5% most expensive artworks:
+                 artist                                                title   price           movement       period              yearCreation
+             Mary Frank                                 Untitled (3 Figures) $995.00           Abstract     Post-War                      1993
+Mariann Loveland-Miller                                             Day Box  $995.00         Surrealism     Post-War                      1983
+          Fred Mitchell                             Killyan Kill, Afternoon  $995.00      Expressionism     Post-War                      1985
+            Philip Read                           Cabbage Encompassing Earth $900.00         Surrealism     Post-War               1990 - 1999
+Julia Noffsinger Rogers                            Breeze Through the Grass  $900.00            Realism     Post-War Second Half 20th Century 
+                  César                          L'Empreinte Digitale (Blue) $900.00   Nouveau Réalisme Contemporary                      1991
+                  César                         L'Empreinte Digitale (White) $900.00   Nouveau Réalisme Contemporary                      1991
+          Freya Hansell                                             Untitled $800.00      Expressionism     Post-War                      1989
+     John Benton Harris                                 Brooklyn Heights NYC $800.00            Realism Contemporary                      2006
+     Adrian Wiszniewski                                            Landscape $800.00         Surrealism     Post-War                      1991
+            T.L. Solien                                    Fragments Of Hope $800.00         Conceptual     Post-War                      1982
+       Frances Ashforth                        Horizon Series, Wind Series 1 $800.00      Expressionism Contemporary                      2011
+           Sandra Clark                                       Huntington #13 $800.00         Surrealism Contemporary                     [nan]
+           Richard Haas                              Bayard-Condict Building $800.00        Traditional     Post-War                      1970
+          Gregory Crane                              Red Island With Rainbow $800.00      Expressionism Contemporary                      2000
+            Alan Herman                                 Untitled, Green Wall $800.00         Minimalism     Post-War                      1980
+             Karen Kunc                                       Current's Edge $800.00           Abstract     Post-War                      1987
+          Joel Janowitz                                           Pale Water $800.00      Expressionism     Post-War                      1987
+            Bill Jensen                                        Original Face $800.00           Abstract Contemporary                      2011
+           Bruce Mclean                                               Spider $800.00      Expressionism     Post-War                      1986
+            Len Jenshel                                     Monument Valley  $800.00      Expressionism     Post-War                      1987
+        Richard Ballard                                              Cypress $800.00 [missing movement]     Post-War                      1990
+              Anne Ross                                           Passageway $800.00         Surrealism Contemporary                      2008
+        Gregory Amenoff                                          Beacon Pink $800.00           Abstract     Post-War                      1986
+         Francis Ruyter                                    Beyond The Forest $800.00            Pop Art Contemporary                      2012
+       Yvonne Jacquette                                         Fog River IV $800.00      Expressionism     Post-War                      1976
+            T.L. Solien                                    Fragments Of Hope $800.00         Conceptual     Post-War                      1982
+         Gregg Saunders                                   Untitled Landscape $800.00            Realism     Post-War        Late 20th Century 
+           Richard Haas                                Grand Central Station $800.00        Traditional     Post-War                      1972
+   Peter Howson, O.B.E.                                                 Stag $800.00            Realism     Post-War                      1986
+          MICHAEL MAZUR                                        Wakeby Island $800.00      Expressionism     Post-War                      1985
+           Donna Dennis                                             Entrance $800.00      Expressionism     Post-War                      1986
+          Darina Karpov                                             Crawlers $800.00         Conceptual Contemporary                      2012
+      John Gundelfinger                                        Untitled No 2 $800.00            Realism     Post-War                      1979
+           Sandra Clark                                        Gamberaia #10 $800.00      Expressionism Contemporary                     [nan]
+          Lizbeth Mitty                                   Nightride Overpass $800.00      Impressionism Contemporary                      2001
+          Konrad Cramer                                Gas Station With Tree $800.00            Realism       Modern                      1931
+            Alan Herman                                  Untitled, Pink Wall $800.00         Minimalism     Post-War                      1980
+       Frances Ashforth                        Horizon Series, Wind Series 4 $800.00      Expressionism Contemporary                      2011
+       Antonio Frasconi                                        High Derricks $800.00      Expressionism     Post-War                      1954
+     Paul Henry Ramirez                              Juicy Little Passion #4 $800.00           Abstract Contemporary                      2005
+             Joe Tilson                                           Signatures $800.00         Conceptual Contemporary                      1988
+         Cinda Sparling                                       Untitled, 1988 $800.00           Abstract     Post-War                      1988
+         Kirsten Stolle                                              Diego I $800.00           Abstract     Post-War                      2002
+       Stephanie Snider                                         Untitled (I) $800.00         Surrealism Contemporary                      2001
+          Donald Traver                    Untitled (From Vessels and Voids) $800.00           Abstract     Post-War                      1994
+        Brian O'Doherty                                             Untitled $800.00           Abstract Contemporary                      2011
+          Steven Sorman                 Spaces Between Words A Deaf Man Sees $800.00         Minimalism     Post-War                      1978
+          Steven Sorman                                        Unheard of II $800.00           Abstract Contemporary                      2002
+         Kate Whiteford                                            Sitelines $800.00           Abstract     Post-War                      1989
+          MICHAEL MAZUR                              Serpentine With Orchids $800.00            Pop Art Contemporary                      2005
+       Stephanie Snider                                        Untitled (II) $800.00           Abstract Contemporary                      2001
+          Steven Sorman                                       Unheard of III $800.00           Abstract Contemporary                      2002
+       Stephanie Snider                                       Untitled (III) $800.00         Surrealism Contemporary                      2001
+             Joe Tilson                                             Zikkurat $800.00            Pop Art     Post-War                      1975
+       Barbara Schwartz                                             Untitled $800.00      Expressionism Contemporary                      2001
+           Bruce Porter                                                 Bend $800.00           Abstract     Post-War                      1979
+     Paul Henry Ramirez                              Juicy Little Passion #6 $800.00           Abstract Contemporary                      2005
+             Joe Tilson                                           Signatures $800.00         Conceptual     Post-War                      1988
+            JOHN WALKER                                               Sorrow $800.00           Abstract     Post-War                      1992
+     John F. Simon, Jr. Heat from the Core Raises Mountains and Opens Oceans $800.00         Conceptual Contemporary                      2011
+         Kate Whiteford                                            Sitelines $800.00           Abstract     Post-War                      1989
+         Kate Whiteford                                            Sitelines $800.00           Abstract     Post-War                      1989
+            Agnes Story                            Fragment Of Pelicano Club $800.00      Expressionism     Post-War                      1984
+         Malcolm Morley                                       Erotic Fruitos $800.00      Expressionism     Post-War                      1993
+             Susan Hall                                         Solitary Oak $800.00            Realism Contemporary                      2012
+         Billy Sullivan                                           Islands #8 $800.00            Realism     Post-War                      1986
+            T.L. Solien                                    Fragments Of Hope $800.00         Conceptual     Post-War                      1982
+             Paul Davis                                                  Max $800.00      Expressionism     Post-War                      1977
+            Len Jenshel                     Painted Rock State Park: Arizona $800.00      Expressionism     Post-War                      1988
+         Stuart Nielsen                                      Shell/Butterfly $800.00      Expressionism     Post-War                      1978
+              Jack Beal                                   Spotted Salamander $800.00      Expressionism     Post-War                      1973
+              Jack Knox                                                Whale $800.00      Expressionism     Post-War                      1986
+           Mary Jo Vath                                                 Lure $800.00      Expressionism     Post-War                      1989
+           JOHN BELLANY                                             Untitled $800.00         Surrealism     Post-War                      1987
+         Steven Barbash                                                Birds $800.00            Realism     Post-War                      1977
+              John Shaw                                      Brooklyn Bridge $800.00      Expressionism     Post-War                      1983
+       Claire Van Vliet                                             Summer 2 $800.00      Expressionism     Post-War                      1985
+            Joan Nelson                                             Untitled $800.00      Expressionism     Post-War                      1990
+           Ron Trujillo                              Atlantis Explosion No 4 $800.00      Expressionism     Post-War                      1987
+            Alan Turner                                      White Landscape $800.00      Expressionism     Post-War                      1978
+           Elspeth Lamb                                              Anaktos $800.00           Abstract     Post-War                      1989
+           Neil Winokur                                                Tools $800.00            Realism     Post-War                      1990
+         Marcia Scanlon                                           Millhollow $800.00            Realism     Post-War                     [nan]
+           Mary Jo Vath                                            Untitled  $800.00            Realism Contemporary                      2003
+          MICHAEL MAZUR                                              The Net $800.00      Impressionism     Post-War                      1977
+          Martin McGinn                                     Plastic Buckets  $800.00      Expressionism Contemporary                      2001
+       Adrianne Wortzel                                           Blue Gray  $800.00            Realism     Post-War                      1990
+          Olivia Munroe                                        A Collection  $800.00            Realism     Post-War                      1980
+    Stephen Neil Lorber                                      Chinese Baskets $800.00            Realism     Post-War                      1977
+          Curtis Ripley                                        The Pink Vase $800.00            Realism     Post-War                      1981
+           Caren Canier                                Still Life with Iris  $800.00            Realism     Post-War                     [nan]
+           Brett Groves                    Correspondence 05 (Strike Gently) $800.00            Realism Contemporary                      2012
+    Stephen Neil Lorber                               Still Life With Lumber $800.00            Realism     Post-War                      1975
+            Carl Roters                                        Indian Horses $800.00            Realism     Post-War                      1971
+            Carl Roters                                        Two Trappers  $800.00            Realism     Post-War                Circa 1970
+          Jean Tinguely                                         Amour Totale $800.00   Nouveau Réalisme Contemporary                      1991
+          Jean Tinguely                                         Amour Totale $800.00   Nouveau Réalisme Contemporary                      1991
+            Linda Besse                                            Lion Cubs $800.00            Realism Contemporary                      2002
+        Steven Campbell                                              Lobster $800.00      Expressionism     Post-War                      1986
+          Susana Solano                        Plaça Del Joc De La Pilota IV $800.00      Expressionism     Post-War                Circa 1987
+          Deborah Brown                                                 Todd $800.00            Realism Contemporary                      2001
+               DON NICE                                             Bullfrog $800.00            Realism     Post-War                      1972
+       Judith S. Miller                       Eric Shows Me The Hidden Parks $800.00            Realism Contemporary                      2006
+          Grant Hacking                                       From Hal's Eye $800.00            Realism     Post-War Second Half 20th Century 
+           June Redfern                                                 Lion $800.00           Abstract     Post-War                      1986
+         Joseph Soloman                                         Garden Scene $800.00      Expressionism     Post-War                      1979
+          Gregory Crane                                 A Brilliant Entrance $800.00      Expressionism Contemporary                      2003
+        Richard Crozier                                   Palms III Ojai, CA $800.00      Expressionism     Post-War                      1979
+       Antonio Frasconi                                    Ice Crusher, Cart $800.00         Conceptual     Post-War                      1952
+           Richard Mock                                     Alaskan Wildlife $800.00         Conceptual Contemporary                      2001
+       Richard Chiriani                            A Schoharie Marsh, Spring $800.00            Realism     Post-War                      1984
+           June Redfern                                                 Wolf $800.00           Abstract     Post-War                      1986
+          Steven Sorman                                             I Am Too $800.00           Abstract     Post-War                      2000
+          Gregory Crane                                 New Moon and Poplars $800.00      Expressionism     Post-War                      1990
+           Lucy Sallick                                     Indian Island II $800.00      Expressionism     Post-War                      1989
+           June Redfern                                                 Seal $800.00           Abstract     Post-War                      1986
+          Forrest Moses                                             Untitled $800.00      Expressionism     Post-War                      1979
+            T.L. Solien                                    Fragments Of Hope $800.00         Conceptual     Post-War                      1982
+            T.L. Solien                                    Fragments Of Hope $800.00         Conceptual     Post-War                      1982
+          Anthony Gross                      Homage To Constable (Salisbury) $800.00      Impressionism     Post-War                      1976
+              Jack Knox                                                 Dove $800.00      Expressionism     Post-War                      1986
+         Marcia Scanlon                                     Delphi Tholos II $800.00            Realism     Post-War                      1985
+            Joan Nelson                                    Untitled (451 Ca) $800.00      Expressionism     Post-War                      1990
+          Susana Solano                        Plaça Del Joc De La Pilota II $800.00      Expressionism     Post-War                      1987
+         Norman Stevens                                           Stonehenge $800.00            Realism     Post-War                      1976
+         Marcia Scanlon                                            Parthenon $800.00            Realism     Post-War                      1986
+          Deborah Brown                                              Sadie I $800.00            Realism Contemporary                      2001
+          Susana Solano                                    Plaza Del Joc III $800.00      Expressionism     Post-War                      1988
+             David True                                        Fragile Wings $800.00      Expressionism     Post-War                      1989
+           Bruce Porter                                Flute Like Voices III $800.00           Abstract     Post-War                      1987
+
+Common top-tier patterns:
+Movement:
+movement_clean
+Expressionism    41
+Realism          31
+Abstract         24
+Conceptual       11
+Surrealism        8
+Period:
+period_clean
+Post-War        93
+Contemporary    37
+Modern           1
+Signed:
+signed_flag
+Signed      114
+Unsigned     17
+
+Interpretation: The top 5% list is the best place to look for the dataset's value formula: repeated movements, periods, and artists matter more than broad averages.
+
+================================================================================
+6. Bottom 50% Investigation
+================================================================================
+Bottom 50% cutoff: $7.00
+Bottom 50% artworks:
+                  artist                                                            title price                              movement           period              yearCreation
+         Justine Kurland                                                         Explorer $1.00                               Realism     Contemporary                      2000
+          Barbara Morgan                                         Martha Graham, Ekstasis  $1.00                       Performance Art           Modern                      1935
+             Linda Besse                                           In the Grass - Cheetah $1.00                               Realism     Contemporary                      2005
+         Jennifer Reeves                                                      Place, 4-17 $1.00                            Conceptual         Post-War                      1997
+           John Bankston                                                    The Inventor  $1.00                               Pop Art     Contemporary                      2012
+        Elsa Cornelissen                                      Untitled (Cheetah Drinking) $1.20                               Realism         Post-War Second Half 20th Century 
+           Grant Hacking                                                Looking for Game  $1.20                               Realism     Contemporary                      2010
+             Carter Mull                                                Untitled (Screen) $1.20                Abstract Expressionism     Contemporary               2006 - 2007
+            ROBERT KELLY                                                         Asana II $1.20                              Abstract         Post-War                      1989
+           Grant Hacking                                                   To the Kouppie $1.20                               Realism         Post-War Second Half 20th Century 
+     Devin Troy Strother                                      Grateful Dead Afro Cat Show $1.25                               Pop Art     Contemporary                      2021
+     Devin Troy Strother                                      Grateful Dead Afro Cat Show $1.25                               Pop Art     Contemporary                      2021
+           Oliver Hirsch                                              Watched Water NBR 4 $1.27                              Abstract     Contemporary             21st Century 
+        Michael Hardesty                                                         Untitled $1.27                              Abstract     Contemporary                      1990
+ Stephanie Kirschen Cole                                                      BB / Market $1.27                              Abstract     Contemporary                      1978
+          Nicholas Howey                                                         Untitled $1.27                              Abstract     Contemporary                      1989
+         Clinton J. Hill                                                  Untitled NBR 58 $1.27                              Abstract     Contemporary                      1975
+            T. L. Solien                                                          Juniper $1.27                              Abstract     Contemporary                      1986
+            Wayne Amedee                                                Source of Freedom $1.27                              Abstract     Contemporary                      1991
+              Gary Bower                                                     Rolph Series $1.27                 Geometric Abstraction     Contemporary                      1970
+             Paul Huxley                    Study Relating To Modus Operandi Series XIV 6 $1.27                              Abstract     Contemporary        Late 20th Century 
+            Denise Green                                                         Both And $1.27                              Abstract     Contemporary                      1979
+             Orly Genger                                                         Untitled $1.27                              Abstract     Contemporary                      2004
+           Michael Kenny                                                Working Drawing 1 $1.27                              Abstract     Contemporary                      1987
+               Tony King                                                         Untitled $1.27                 Geometric Abstraction         Post-War                      1975
+             Derek Hirst                                    Sacred Mountain Series II, #5 $1.27                              Abstract     Contemporary                      1987
+Christopher Olav Jenssen                                                           No 249 $1.27                              Abstract     Contemporary                      1986
+            Fred Gutzeit                                                   Balls with Red $1.27                              Abstract           Modern                      1971
+            Mary Heebner                                                           Powder $1.27                              Abstract           Modern                      1979
+             Anne Gilman                               A Known Quantity, Subway Series #3 $1.27                            Conceptual     Contemporary                      2000
+Christopher Olav Jenssen                                                           No 245 $1.27                              Abstract     Contemporary                      1985
+       Porfirio Di Donna                                                    Untitled #123 $1.27                              Abstract     Contemporary                      1975
+             Orly Genger                                                         Untitled $1.27                              Abstract     Contemporary                      2004
+     Marischa Burckhardt                                                      Cut Squares $1.27                 Geometric Abstraction     Contemporary                      1978
+         Pietro Consagra                                                         Diasporo $1.27                              Abstract     Contemporary                      1973
+             Orly Genger                                                         Untitled $1.27                              Abstract     Contemporary                      2004
+           Richard Smith                                          On The Bowery Number 32 $1.27                               Pop Art     Contemporary                Circa 1964
+               Jon Groom                                                         Untitled $1.27                 Geometric Abstraction     Contemporary                      1985
+       Christopher Beane                                               Marble Painting 16 $1.27                              Abstract     Contemporary                      2012
+            Laura Newman                                                  Blue And Orange $1.27                              Abstract     Contemporary                      1987
+            T. L. Solien                                                   Blue Stem Land $1.27                              Abstract     Contemporary                      1986
+             Solien T.L.                                                         Untitled $1.27        Organic/Biomorphic Abstraction     Contemporary                      1990
+        [unknown artist]                                                            [nan] $1.27                               Realism     Contemporary                     [nan]
+           Frances Barth                                         Untitled Drawing Nbr 201 $1.27                 Geometric Abstraction     Contemporary                      1976
+       Christopher Beane                                              Marble Painting 114 $1.27                              Abstract     Contemporary                      2012
+           David Hornung                                                Ladder / Triangle $1.27                            Surrealism     Contemporary                      1988
+         William Zehngut                                        Still Life With Blue Vase $1.27                               Realism     Contemporary                      1979
+              Nancy Blum                                            Print Fields 1 (Pink) $1.27                              Abstract     Contemporary                      2002
+            Ralph Hilton                                                         Untitled $1.27                              Abstract     Contemporary                      1981
+              David Roth                                          Metamorphising/Spectrum $1.27                 Geometric Abstraction         Post-War                Circa 1971
+         George T. Grant                                                           Fall I $1.27                              Abstract     Contemporary                      2008
+          Stuart Nielsen                                                         Untitled $1.27                              Abstract     Contemporary                      1976
+            Denise Green                                                 Becoming Subject $1.27                              Abstract     Contemporary                      1979
+          Sonja Landberg                                          Drawing With Red Square $1.27                 Geometric Abstraction         Post-War                Circa 1991
+         George T. Grant                                             Tomorrow Being Today $1.27                              Abstract     Contemporary                      1987
+           Aaron Siskind                                                      Chicago 224 $1.29                               Realism         Post-War        Late 20th Century 
+       Keith Jacobshagen                                                    Evening XXIII $1.50                         Expressionism         Post-War                      1990
+             John Berens                                               Trees and Darkness $1.50                         Expressionism         Post-War                      1990
+             Nancy Brett                                                 Roaring River 73 $1.50                         Expressionism         Post-War                      1989
+           Diane Sophrin                                              View Of Living Room $1.50                               Realism         Post-War                      1983
+ John Andre Gundelfinger                                                  Untitled No. 16 $1.50                         Impressionism         Post-War                      1977
+           Bernard Chaet                                           Untitled Landscape #22 $1.50                         Expressionism         Post-War                      1978
+            Giora Dublon                                                     Judean Hills $1.50                         Expressionism         Post-War                      1989
+           Charles Hawes                                                         Miss Kim $1.50                               Realism         Post-War                      1970
+         Paul Narkiewicz                                                          Nursery $1.50                         Expressionism         Post-War                      1980
+            Barbara Apel                                                   Landscape No 8 $1.50                         Expressionism         Post-War                      1984
+             Dennis Leon                                                      Djerassi #8 $1.50                         Expressionism         Post-War                Circa 1983
+         Angelo Ippolito                                            An American Collage X $1.50                            Surrealism         Post-War                      1976
+             John Berens                                               Romantic Landscape $1.50                         Expressionism         Post-War                      1990
+           Gwynn Murrill                                                          Vicenza $1.50                               Realism         Post-War        Late 20th Century 
+       Richard Bernstein                                            Mick Jagger Newspaper $1.50                               Pop Art     Contemporary                      1969
+         George Atkinson                                                  North Of Pawnee $1.50                         Impressionism         Post-War                      1989
+ John Andre Gundelfinger                                                   Untitled No. 4 $1.50                         Impressionism         Post-War                      1977
+          Terence LaNoue                                                 Deccan Suite #15 $1.50                              Abstract         Post-War                      1979
+             Alan Turner                                           Autumn Covering Summer $1.50                         Expressionism         Post-War                      1979
+          Joseph Sweeney                                       University Of PA Boathouse $1.50                               Realism         Post-War                      1993
+            Sandy Walker                                                     Beach Pastel $1.50                         Expressionism         Post-War                      1979
+            Sandy Walker                                                   Ocean Series I $1.50                         Expressionism         Post-War                      1978
+          Donald Sanders                                                    Night Venture $1.50                         Expressionism         Post-War                      1987
+       Victoria Scalfani                                                         Shadow I $1.50                         Expressionism     Contemporary             21st Century 
+          Billy Sullivan                                                     Palisades #4 $1.50                               Realism         Post-War                      1986
+            Richard Haas                                        New York Central Building $1.50                           Traditional         Post-War                      1974
+             David Dewey                                  Morning Shadows, Marshall Point $1.50                         Impressionism     Contemporary                      1984
+               Jon Imber                                        Red Bramble, Drumlin Farm $1.50                            Surrealism         Post-War                Circa 1989
+          Mary Armstrong                                                Tide Pool Shuffle $1.50                         Expressionism         Post-War                      1984
+          Billy Sullivan                                                  Daisy On Carpet $1.50                               Realism         Post-War                      1981
+         James Romberger                                              Third Street Garden $1.50                               Realism         Post-War                      1990
+        Alberto Morrocco                                           Berthed Boats, Camogli $1.50                               Realism         Post-War                      1988
+            Marina Adams                                                       Untitled 2 $1.50                              Abstract     Contemporary                      2018
+            Mary Jo Vath                                                             Wave $1.50                         Expressionism         Post-War                      1985
+              Enoc Perez                                                         Untitled $1.50                               Realism     Contemporary                      2005
+          Alex Stohlberg                                                       Night Barn $1.50                            Minimalism         Post-War                      1990
+            Marilyn Duke                                                        September $1.50                         Expressionism         Post-War                      1984
+           Ella Delyanis                                      Study, Storm Over Bell Pond $1.50                    [missing movement] [missing period]                      1983
+             T.L. Solien                                                        Blood Tug $1.50                         Expressionism         Post-War        Late 20th Century 
+            Sally Amster                                              The Cove and Beyond $1.50                         Expressionism         Post-War                      1981
+            Susan Laufer                                      Lifeline Drawing Series #28 $1.50                              Abstract         Post-War                      1988
+     Joseph A. Salvatore                                                 Book Of Jeremiah $1.50                            Conceptual         Post-War                      1981
+        Richard Garrison                                                Untitled (Yellow) $1.50                            Conceptual     Contemporary                      2009
+Eugene Charlton-Rafalsky                                               Untitled Landscape $1.50                         Expressionism         Post-War                      1974
+          Ray Ciarrocchi                                            Cove at Bremen, Maine $1.50                         Impressionism         Post-War                      1978
+          Susan Wilmarth                                                         Untitled $1.50                              Abstract         Post-War                      1977
+            Stephen Lack                                                      Red Citroen $1.50                         Expressionism         Post-War                      1989
+      Christine McArthur                                                  Strawberry Tots $1.50                         Expressionism     Contemporary                     [nan]
+         Judy Ledgerwood                                        Untitled, Evening Drawing $1.50                              Abstract         Post-War                      1989
+           RICHARD WOODS                    Remnant Number 6, Inside The Bedroom Cupboard $1.50                               Pop Art     Contemporary                      2012
+              Laura Wait                                                 Scriptograph #14 $1.50                         Expressionism     Contemporary                      2012
+        Michael Tetherow                                             Early Summer Drawing $1.50                         Expressionism         Post-War                      1990
+           Peter Schroth                                          Landscape Study (Pines) $1.50                            Surrealism         Post-War                      1989
+            Bruce Mclean                                             Misdirected Concerns $1.50                         Expressionism         Post-War                      1988
+     Stephen Neil Lorber                                                Navajo Ceremonial $1.50                               Realism         Post-War                     [nan]
+               Amy Scott                                         Winter-Rose/Katy's Vase  $1.50                               Realism         Post-War                     [nan]
+           Frances Kuehn                                        Untitled (NBR 8) (APPLE)  $1.50                               Realism         Post-War                     [nan]
+           Chuck Webster                                                         Untitled $1.50                              Abstract     Contemporary                      2011
+   Margaret Ponce Israel                                                           Letter $1.50                            Conceptual         Post-War             20th Century 
+          Jane Rosenberg                                          Upright Curves Number 3 $1.50                            Minimalism         Post-War                      1977
+           Richard Woods                                          Woodblock Inlays 1 of 4 $1.50                               Pop Art     Contemporary                      2011
+             Ann Turnley                                                       Fancy Wall $1.50                              Abstract         Post-War                      1978
+      Christine Olsavsky                                                     Humid Hearts $1.50                              Abstract         Post-War                      1989
+              Bob Nugent                                                     Letter Folio $1.50                         Expressionism         Post-War                      1977
+             Mark Wilson                                                         Untitled $1.50                              Abstract     Contemporary                      2008
+              Max Miller                                                  Untitled NBR 60 $1.50                              Abstract         Post-War                      1987
+               Dan Walsh                                                Viewing Suite III $1.50                              Abstract     Contemporary                      2008
+           Arnold Genthe                                                       New Mexico $1.50                               Realism           Modern                Circa 1900
+           Chuck Webster                                                         Untitled $1.50                              Abstract     Contemporary                      2011
+           RICHARD WOODS                                          Woodblock Inlays 4 Of 4 $1.50                               Pop Art     Contemporary                      2011
+           Meyer Vaisman                                                              Leo $1.50                                Neogeo     Contemporary               1992 - 1993
+          Marcia Scanlon                                                    Millhollow XI $1.50                               Realism         Post-War                     [nan]
+         Judy Ledgerwood                                        Untitled, Terra Cotta Red $1.50                              Abstract         Post-War                      1989
+            Michele Boll                                                             Hess $1.50                               Realism         Post-War                      1980
+               Dan Walsh                                                 Viewing Suite II $1.50                            Minimalism     Contemporary                      2008
+          Jane Rosenberg                                          Upright Curves Number 2 $1.50                            Minimalism         Post-War                      1977
+           RICHARD WOODS                           Remnant Number 1, Around The Fireplace $1.50                               Pop Art     Contemporary                      2012
+         Karim Noureldin                                                   Untitled, 2000 $1.50                            Minimalism     Contemporary                      2008
+               Dan Walsh                                                 Viewing Suite IV $1.50                              Abstract     Contemporary                      2008
+            Sarah Braman                                               Indian Summer 8 pm $1.50                              Abstract     Contemporary                      2010
+             Kika Karadi                                             Untitled (OPM No. 1) $1.50                              Abstract     Contemporary                      2014
+         Frederick Wardy                                                         Untitled $1.50                            Minimalism         Post-War                      1974
+           Leatrice Rose                                                          Bananas $1.50                               Realism         Post-War                     [nan]
+         Frederick Wardy                                                         Untitled $1.50                            Minimalism         Post-War                      1974
+            Willie White                                                         Untitled $1.50                         Expressionism         Post-War                      1986
+           Richard Woods                                          Woodblock Inlays 3 of 4 $1.50                               Pop Art     Contemporary                      2011
+           RICHARD WOODS                               Remnant Number 5, By The Back Door $1.50                               Pop Art     Contemporary                      2012
+            David Storey                                        Living With The Lights On $1.50                            Surrealism         Post-War                      1988
+           RICHARD WOODS                                 Remnant Number 3, Under The Sink $1.50                               Pop Art     Contemporary                      2012
+            Mel Pekarsky                                                       Blue Hills $1.50                         Expressionism         Post-War                      1977
+            Laura Newman                                            Biomorphic Furniture  $1.50                              Abstract         Post-War                      1989
+        Debra Bermingham                                                    Wedding Gift  $1.50                               Realism         Post-War                     [nan]
+           Robert Parker                                                   Irish Interior $1.50                         Expressionism         Post-War                     [nan]
+            Margo Sawyer                                                        Ascension $1.50                              Abstract         Post-War               1987 - 1989
+              Mary Frank                                                     Mating Gnus  $1.59                               Realism         Post-War        Late 20th Century 
+           Ivan Albright                                                        Follow Me $1.80                               Realism           Modern                      1948
+           Hayal Pozanti                                                  A Sacred Canopy $1.84                 Geometric Abstraction     Contemporary                      2014
+      William Lee Hankey                                                   Coombe Village $1.88                         Impressionism           Modern       Early 20th Century 
+         Anders Knutsson                                                    The Swimmers  $1.90                              Abstract         Post-War                Circa 1980
+     George Pearse Ennis                                                      River Scene $1.90                         Impressionism           Modern                Circa 1925
+         Matthew Brannon                                             How It All Ends 2006 $2.00                            Conceptual     Contemporary                      2006
+         Matthew Brannon                                                  Sick Whore 2006 $2.00                            Conceptual     Contemporary                      2006
+             Hiro Yokose                                                   Untitled #3972 $2.00                           Romanticism     Contemporary                      2003
+   Sophie Von Hellermann                                                        Untitled  $2.00                         Expressionism     Contemporary                      2010
+           Jutta Koether                                                         Untitled $2.00                         Expressionism     Contemporary                      1992
+           Ruth Bernhard                                              Shell and Driftwood $2.00                               Realism           Modern                      1943
+             Dawn Mellor                                                        Untitled  $2.00                         Expressionism     Contemporary                      1998
+       Richard Bernstein                                                    Candy Darling $2.00                               Pop Art     Contemporary                      1968
+            John Fischer                                                         Untitled $2.00                         Expressionism         Post-War        Late 20th Century 
+             Henry Moore                                Les Poètes, Four Standing Figures $2.00                              Abstract         Post-War                      1973
+             Henry Moore                              Les Poètes, Ideas from a Sketchbook $2.00                              Abstract         Post-War                      1976
+             Henry Moore                               Les Poètes, Three Sculptural Forms $2.00                              Abstract         Post-War                      1973
+             Henry Moore                                      Les Poètes, Reclining Woman $2.00                              Abstract         Post-War                      1973
+         Jason Bereswill                                           Study for Saline Rocks $2.00                               Realism     Contemporary                      2008
+             Henry Moore                                          Les Poètes, Creole Lady $2.00                              Abstract         Post-War                      1973
+             Henry Moore                                            Les Poètes, Two Heads $2.00                              Abstract         Post-War                      1973
+          Barbara Morgan                             Martha Graham, Satyric Festival Song $2.00                       Performance Art           Modern                      1940
+          Barbara Morgan                                         Martha Graham,  Ekstasis $2.00                       Performance Art           Modern                      1935
+             Oskar Laske                                                     Meadow Scene $2.16                         Impressionism           Modern       Early 20th Century 
+   Charlemagne Palestine                                        356 CcornUuoOrphanosS two $2.20                            Conceptual     Contemporary                      2018
+        CARL VAN VECHTEN                                                  Dizzy Gillespie $2.25                    [missing movement]         Post-War                      1955
+        Takashi Murakami                                         Jellyfish Eyes - White 1 $2.25                               Pop Art     Contemporary                      2006
+        Takashi Murakami                                         Jellyfish Eyes - Black 1 $2.25                               Pop Art     Contemporary                      2004
+        Takashi Murakami                                         Jellyfish Eyes - Black 3 $2.25                               Pop Art     Contemporary                      2004
+ Patrick Caulfield, R.A.                                               For John Constable $2.25                               Pop Art         Post-War                      1976
+            RENÉ LALIQUE                                   Drawings of a Pendant and Comb $2.25                           Art Nouveau     19th Century               1890 - 1899
+          Doris McCarthy                                                          rosadue $2.50                              Abstract     Contemporary                      2021
+        Elsa Cornelissen                                                   Leopard on Log $2.50                               Realism         Post-War Second Half 20th Century 
+          Doris McCarthy                                                          Arancia $2.50                              Abstract     Contemporary                      2021
+          Doris McCarthy                                                          lampone $2.50                              Abstract     Contemporary                      2021
+ Julia Noffsinger Rogers                                                    Dappled Light $2.50                               Realism         Post-War Second Half 20th Century 
+              Mary Frank                                                         Untitled $2.50                              Art Brut         Post-War                      1976
+          William Bailey                                                         Stradina $2.50                               Realism     Contemporary                      2002
+Alexis Marguerite Teplin                                             Feverish Embarkation $2.50                              Abstract     Contemporary                      2001
+          Doris McCarthy                                                      funzionario $2.50                              Abstract     Contemporary                      2021
+             Hiro Yokose                                                   Untitled #3890 $2.50                           Romanticism     Contemporary                      2002
+          Doris McCarthy                                                      orizzontale $2.50                              Abstract     Contemporary                      2021
+     Kim Gottlieb Walker                        Bob Marley Bare Chest at Window, Jamaica  $2.50                               Realism         Post-War                      1975
+           Joel Otterson                            Mr. and Mrs. Monster Meat Carving Set $2.50                            Conceptual     Contemporary                      1994
+          Doris McCarthy                                                        giallouno $2.50                              Abstract     Contemporary                      2022
+          Louise Donegan                                                     Requin Rouge $2.50                               Pop Art     Contemporary                      2016
+     Kim Gottlieb Walker                               Jimi Plays Backstage at The Shrine $2.50                               Realism         Post-War                      1967
+    Dennis Hollingsworth                                                      Oboja Negra $2.50                              Abstract     Contemporary                      2006
+              Ed  Ruscha                               Bow-Tie Rivet (Bow-Tie Landscapes) $2.50                               Realism     Contemporary                      2003
+               Math Bass                                                            Newz! $2.50                 Geometric Abstraction     Contemporary                      2018
+             James Siena                      Taste The Houses, Twirly, Upside Down Devil $2.55                 Geometric Abstraction     Contemporary                      1997
+    Harry Wilson Watrous                             Still Life with St. Anthony Figurine $2.55                               Realism           Modern                Circa 1930
+          Henry Schouten                                                  Hens and Chicks $2.60                         Impressionism     19th Century        Late 19th Century 
+           Russell Young                                                           Bardot $2.70                               Pop Art     Contemporary                      2007
+           Russell Young                                                           Bardot $2.70                               Pop Art     Contemporary                      2007
+          Patricia Treib                                                         Pendulum $2.80                              Abstract     Contemporary                      2018
+          Harry Callahan                     Water Reflections, Bass Rocks, Massachusetts $3.00                               Realism         Post-War                Circa 1971
+           Ruth Bernhard                                                           Teapot $3.00                            Surrealism         Post-War                      1976
+            Irene Mamiye                                                             Rays $3.00                               Pop Art     Contemporary             21st Century 
+  Albert Clark &amp; Son                                                Horse In A Stable $3.00                           Traditional     19th Century                      1894
+           Ruth Bernhard                                                             Joan $3.00                               Realism         Post-War                      1962
+            Irene Mamiye                                                             Rays $3.00                               Pop Art     Contemporary             21st Century 
+           Ruth Bernhard                                                    Rockport Nude $3.00                               Realism         Post-War                      1946
+            Irene Mamiye                                                             Rays $3.00                               Pop Art     Contemporary             21st Century 
+           Ruth Bernhard                                                         Two Cows $3.00                               Realism           Modern                      1937
+            Irene Mamiye                                                             Rays $3.00                               Pop Art     Contemporary             21st Century 
+            Irene Mamiye                                                             Rays $3.00                               Pop Art     Contemporary             21st Century 
+       Pavel Tchelitchew                                            Drawings of the Opera $3.00                            Surrealism         Post-War  First Half 20th Century 
+           Donald Sultan                                         Fruit and Flowers, Roses $3.00                               Pop Art         Post-War                      1992
+            John Fischer                                                   Triangle #G.10 $3.00                              Abstract         Post-War                      1984
+            Lucien Hervé                                          Maquette de Jean Prouvé $3.00                               Realism         Post-War                      1950
+        Michael Williams                                        Untitled (One Fourth Jew) $3.00                            Conceptual     Contemporary                      2010
+           Donald Sultan                                  Fruit and Flowers, Yellow Roses $3.00                         Expressionism         Post-War                      1992
+           Donald Sultan                            Fruit and Flowers III, Yellow Peppers $3.00                               Pop Art         Post-War                      1993
+           Donald Sultan                                  Fruit and Flowers III, Acanthus $3.00                            Minimalism         Post-War                      1992
+           Donald Sultan                                 Fruit and Flowers, Calla Lillies $3.00                               Pop Art         Post-War                      1992
+           Donald Sultan           Fruit and Flowers III, Five Pears, a Lemon, and an Egg $3.00                               Pop Art         Post-War                      1994
+           Donald Sultan                              Fruit and Flowers III, Pomegranates $3.00                               Pop Art         Post-War                      1994
+           Donald Sultan            Fruit and Flowers III, Two Pears, a Lemon, and an Egg $3.00                               Pop Art         Post-War                      1994
+       Richard Bernstein                                                             Ruby $3.00                               Pop Art     Contemporary                      1977
+              Mike Bidlo                                              Not Warhol, Marilyn $3.00                               Pop Art     Contemporary                      1984
+             James Siena                                                          Antenna $3.00                 Geometric Abstraction     Contemporary                      2003
+             James Siena                                       Spacelock (second version) $3.00                 Geometric Abstraction     Contemporary                      1999
+             JOHN GIBSON                                                       Small Ball $3.00                               Realism     Contemporary                      2003
+     Kim Gottlieb Walker                                    Andy Warhol Smiling (Unusual) $3.00                               Realism         Post-War                      1970
+       Richard Bernstein                                                          Diamond $3.00                               Pop Art     Contemporary                      1977
+        Gillian Carnegie                                                        Untitled  $3.00                         Impressionism     Contemporary                      1998
+            John Fischer                                                   Triangle #NY.6 $3.00                         Expressionism         Post-War                      1972
+            John Fischer                                                     Triangle #NY $3.00                              Abstract         Post-War                      1972
+            John Fischer                                                   Vive la France $3.00                         Expressionism         Post-War                      1960
+     Kim Gottlieb Walker                                                      Rod Stewart $3.00                               Realism         Post-War                      1970
+     Kim Gottlieb Walker                             Carol King and James Taylor, London  $3.00                               Realism         Post-War                      1971
+     Kim Gottlieb Walker                                                       Bob Marley $3.00                               Realism         Post-War                      1975
+           Hayal Pozanti                                                      Active Cell $3.00                 Geometric Abstraction     Contemporary                      2014
+            Louis Fabien                                                  Coupe et Fruits $3.00                         Impressionism         Post-War         Mid 20th Century 
+           Grant Hacking                                                  Zebras Drinking $3.00                               Realism     Contemporary                      2000
+           Donald Sultan                                                  Black Flowers 1 $3.00                         Expressionism         Post-War                      1996
+        Takashi Murakami     And Then... All Things Good and Bad, All Days Fine and Rough $3.00                               Pop Art     Contemporary                      2014
+        Takashi Murakami                                           Flower Ball (Dumpling) $3.00                               Pop Art     Contemporary                      2013
+           Grant Hacking                                   Cheetah Family (Distant Rain)  $3.00                               Realism         Post-War Second Half 20th Century 
+               Dan Walsh                                                  Manifold - Blue $3.08                            Minimalism     Contemporary                      2014
+               Dan Walsh                                                   Manifold - Red $3.08                            Minimalism     Contemporary                      2014
+               Edgar Nye                                                   Going Home #24 $3.25                         Expressionism           Modern                      1935
+              Kota Ezawa                Conical Intersect (After Gordon Matta-Clark 1975) $3.50                               Realism     Contemporary                      2005
+              Kota Ezawa                                            The Melody of Destiny $3.50                            Conceptual     Contemporary                      2008
+          Harry Callahan                 Beach and Shells, Horseneck Beach, Massachusetts $3.50                               Realism         Post-War                      1978
+         Giuseppe Penone                                                          Brain I $3.50                            Conceptual     Contemporary                      2000
+            Marc Chagall                                                 The Angel, M.288 $3.50                            Surrealism         Post-War                      1960
+           Vernon Fisher                                             Objects in the Field $3.50                            Conceptual         Post-War                      1990
+           Günther  Förg                                                 Untitled (Green) $3.55                             Modernism     Contemporary                      1993
+           Günther  Förg                                          Untitled (Orange/Black) $3.55                             Modernism     Contemporary                      1993
+        Ferdinand Bassot                                                   Pretty in Pink $3.60                               Realism     19th Century        Late 19th Century 
+         Charles Arnoldi                                                           Walter $3.68                Abstract Expressionism     Contemporary                      2013
+         Charles Arnoldi                                                           Skylar $3.68                Abstract Expressionism     Contemporary                      2013
+               Arie Smit                                                    Bathing Place $3.80                         Expressionism         Post-War                      1974
+            Bruce Nauman                                                         Sequence $3.90                               Pop Art         Post-War                      1969
+        After Kota Ezawa                         The Bohemians (After August Sander 1924) $4.00                               Realism     Contemporary                      2006
+          Harry Callahan                      Brown Grass, Horseneck Beach, Massachusetts $4.00                               Realism         Post-War                Circa 1971
+              Kota Ezawa                                Earth from Moon (After NASA 1969) $4.00                               Realism     Contemporary                      2006
+       Richard Bernstein                                             Muse (Pat Cleveland) $4.00                               Pop Art     Contemporary                      1975
+             Eric Fischl                                     Two Bathers, Black and White $4.00                         Expressionism     Contemporary                      2007
+        Lita Albuquerque                                               Island Universes I $4.00                     Environmental Art     Contemporary               2002 - 2020
+            John Fischer                                                        Untitled  $4.00                         Expressionism         Post-War                      1984
+           Leonardo Drew                                                            CPP10 $4.00                       Post-Minimalism     Contemporary                      2015
+           Leonardo Drew                                                            CPP11 $4.00                       Post-Minimalism     Contemporary                      2015
+            Marcel Dzama                                         Here's a Fine Revolution $4.00                         Magic Realism     Contemporary                      2015
+        Guillermo Kuitca                                                       Coat Check $4.00                 Geometric Abstraction     Contemporary                      2002
+       Richard Bernstein                                                     Nude Beatles $4.00                               Pop Art     Contemporary                      1968
+            Flip Schulke                Muhammad Ali at the Fifth Street Gym, Miami Beach $4.00                               Realism           Modern                      1964
+            Flip Schulke   Cassius Clay training in a pool at the Sir John Hotel in Miami $4.00                               Realism           Modern                      1964
+            Flip Schulke                                        Cassius Clay, Miami Beach $4.00                               Realism         Post-War                      1961
+          Michele Abeles                                                            3-Way $4.00                            Conceptual     Contemporary                      2013
+         John Baldessari                                   Visionaire 64 Art Blue Edition $4.00                            Conceptual     Contemporary                      2014
+               Zak Smith                        Things I Drew and Pinned to the Wall 2007 $4.00                                  Punk     Contemporary                      2007
+               Zak Smith                     Full-Spectrum Dominance in All Theaters 2007 $4.00                                  Punk     Contemporary                      2007
+           Ruth Bernhard                                            Dark Torso with Hands $4.00                               Realism         Post-War                      1971
+            John Shearer                                          Muhammed Ali (Training) $4.00                               Realism           Modern                     [nan]
+           Ruth Bernhard                                                   Abstract Torso $4.00                              Abstract         Post-War                      1947
+           Ruth Bernhard                                                With Turban No. 1 $4.00                               Realism         Post-War                      1962
+      Hossein Edalatkhah                                              Entitled the Second $4.38                         Expressionism     Contemporary                      2020
+      Hossein Edalatkhah                                                        Shahmaran $4.38                         Expressionism     Contemporary                      2020
+      Hossein Edalatkhah                                                         Entitled $4.38                         Expressionism     Contemporary                      2020
+         Giuseppe Penone                                                         Brain II $4.50                            Conceptual     Contemporary                      2000
+              Ernst Haas                                                         NYC, USA $4.50                               Realism         Post-War                      1953
+               Joe Goode                                                  Untitled (028C) $4.50                            Conceptual     Contemporary                      1971
+             Ralph Morse                        Cassius Clay After Defeating Sonny Liston $4.50                               Realism           Modern                      1964
+        Berndnaut Smilde                                                      Iconoclouds $5.00                            Conceptual     Contemporary                      2013
+           Sterling Ruby                                                      Carvings 5  $5.00                              Abstract     Contemporary                      2006
+         Allan  McCollum                                Lands of Shadow and Substance #27 $5.00                            Conceptual     Contemporary                      2014
+      Edmund Darch Lewis                                       Morning on the Brandywine  $5.00                               Realism     19th Century                      1896
+         Allan  McCollum                                Lands of Shadow and Substance #21 $5.00                            Conceptual     Contemporary                      2014
+               Leo Gabin                                                  Two on Sidewalk $5.00                              Abstract     Contemporary                      2016
+       Matthias Dornfeld                                                      Blumenszene $5.00                              Abstract     Contemporary                      2010
+            Pierre Couzy                                                 Vigilant Cheetah $5.00                               Realism         Post-War Second Half 20th Century 
+            Anne Appleby                                                       Cottonwood $5.00                            Minimalism     Contemporary                      2012
+        Bernard Taurelle                                                       Le Gouter  $5.00                         Impressionism         Post-War         Mid 20th Century 
+        John Chamberlain                                                      Tasted Snow $5.00                Abstract Expressionism     Contemporary                      1996
+           Ruth Bernhard                                                         Harvest  $5.00                               Realism         Post-War                      1953
+          Sergei Bongart                             Untitled, Still Life with Watermelon $5.00                    Post-Impressionism         Post-War         Circa 1970 - 1979
+      James A. Fetherolf                           Mount Eisenhower (Banff National Park) $5.00                               Realism         Post-War Second Half 20th Century 
+      James A. Fetherolf                                                     Big Medicine $5.00                               Realism         Post-War Second Half 20th Century 
+           Grant Hacking                                  Late Afternoon Shadows, Cheetah $5.00                               Realism     Contemporary                      2001
+            Pierre Couzy                                                          Cheetah $5.00                               Realism         Post-War Second Half 20th Century 
+            John Fischer                                                           Escape $5.00                            Surrealism         Post-War                      1981
+        Bernard Taurelle                                             Jeune Fille Songeuse $5.00                    Post-Impressionism         Post-War         Mid 20th Century 
+         Allan  McCollum                                 Lands of Shadow and Substance #2 $5.00                            Conceptual     Contemporary                      2014
+            Flip Schulke              Cassius Clay at the 5th Street Gym, Miami Beach, FL $5.00                               Realism           Modern                      1961
+           Sterling Ruby                                                       Carvings 2 $5.00                              Abstract     Contemporary                      2006
+          Mimmo Paladino                                          California Suite No. 10 $5.00                         Expressionism     Contemporary                      2004
+    Carlos W. Desrosiers                                                 Creation no. 008 $5.00                              Abstract     Contemporary                      2021
+              Mike Reesé                                           Greed Sweet Like Candy $5.00                               Pop Art     Contemporary                      2021
+           Sterling Ruby                                                      Carvings 3  $5.00                              Abstract     Contemporary                      2006
+           Sterling Ruby                                                       Carvings 1 $5.00                              Abstract     Contemporary                      2006
+      Raymond Cauchetier 'À bout de souffle' (Belmondo and Seberg, Champs Elysées, Paris) $5.00                               Realism         Post-War                      1959
+        Norman Parkinson                                            Cardin Hat Over Paris $5.00                               Realism         Post-War                      1948
+      Robert  Motherwell                                      Blue Gesture (Octavior Paz) $5.00                Abstract Expressionism         Post-War                      1988
+           Sterling Ruby                                                      Carvings 4  $5.00                              Abstract     Contemporary                      2006
+       Richard Bernstein                                                         Iggy Pop $5.00                               Pop Art     Contemporary                      1970
+           Russell Young                                                     Marilyn Hope $5.10                               Pop Art     Contemporary                      2013
+           Russell Young                                                 Marilyn Portrait $5.10                               Pop Art     Contemporary                      2011
+                Hung Liu                                        Migrant Child: with Bunny $5.50                               Realism     Contemporary                      2019
+           LEWIS W. HINE                                      Selected Images of Workers  $5.50                               Realism           Modern               1911 - 1915
+        Jockum Nordström                                                   House and Bugs $5.50                            Surrealism     Contemporary                      2008
+           David Lamelas                                 Woman Running in Twelve Sections $5.50                            Conceptual     Contemporary               1965 - 2018
+  Philip Howard Evergood                                              Wounders of a Frog  $5.50                         Expressionism         Post-War                      1958
+              Biff Elrod                                                          G-OW-RW $5.50                               Pop Art     Contemporary                      2008
+      James A. Fetherolf                                                Untitled (Laguna) $6.00                               Realism         Post-War Second Half 20th Century 
+          Harry Callahan                    Skyscraper with Person and Flagpole, New York $6.00                               Realism         Post-War                      1977
+      James A. Fetherolf                                                   Abandoned Barn $6.00                               Realism         Post-War Second Half 20th Century 
+           Ruth Bernhard                                                       Eagle/Edin $6.00                               Realism           Modern                Circa 1941
+           Maurice Braun                                               Harbor at Cape Cod $6.00                         Impressionism           Modern       Early 20th Century 
+              Tomma Abts                                         Untitled (small circles) $6.00                              Abstract     Contemporary                      2015
+           Grant Hacking                                              Zebras in the Hills $6.00                               Realism     Contemporary                      2000
+      James A. Fetherolf                                       Agathlan (Monument Valley) $6.00                               Realism         Post-War Second Half 20th Century 
+           William Klein            Serge Gainsbourg (Cover for 'Love on the Beat' Album) $6.00                               Realism         Post-War                      1984
+            John Fischer                                                        Untitled  $6.00                         Expressionism         Post-War                      1971
+           William Klein                                     Dorothy + Little Bara, Paris $6.00                               Realism         Post-War                      1960
+            Mieke Marple                                             Erotic Garden (Lily) $6.00                          Feminist Art     Contemporary                      2021
+            Paul Jenkins                                                     Hellenic Ode $6.00                Abstract Expressionism         Post-War                      1959
+            Mieke Marple                                   Exotic Garden (Venus Fly Trap) $6.00                          Feminist Art     Contemporary                      2021
+            Mieke Marple                                            Exotic Garden (Flora) $6.00                          Feminist Art     Contemporary                      2021
+            Allan Sekula                                   Abandoned Dover Marine Station $6.00                               Realism     Contemporary                 1996-2003
+            John Fischer                                                        Untitled  $6.00                         Expressionism         Post-War                      1971
+            John Fischer                                                         Portrait $6.00                         Expressionism         Post-War                      1972
+            John Fischer                                                    Cain and Abel $6.00                         Expressionism         Post-War                      1971
+            John Fischer                                             Horizontal Extension $6.00                         Expressionism         Post-War                      1990
+          Michael Wesely                                                     Square Meals $6.00                              Abstract     Contemporary                      1996
+           Russell Young                                             Marilyn Crying (B+W) $6.00                               Pop Art     Contemporary                     [nan]
+            John Fischer                                                            Yaweh $6.00                         Expressionism         Post-War                      1984
+       Richard Bernstein                                                   Picasso Pixels $6.00                               Pop Art     Contemporary                      1998
+         Lawrence Weiner                                     BE THAT AS IT MIGHT - ASPIRE $6.00                            Conceptual     Contemporary                      2009
+            John Fischer                                         Horizontal Line of Lines $6.00                         Expressionism         Post-War                      1990
+           RALPH STEINER                                                   Portfolio III  $6.50                               Realism           Modern               1921 - 1929
+               Pat Steir                                             Hand Painted Lily #1 $6.50                            Conceptual     Contemporary               1992 - 2004
+              Biff Elrod                                                    Other Woman I $6.50                               Pop Art     Contemporary                      2011
+            John Fischer                                                    Secret Source $6.50                         Expressionism         Post-War                      1972
+         Abelardo Morell           Camera Obscura Image of the Brooklyn Bridge in Bedroom $7.00                               Realism         Post-War                      1999
+             Chris Ofili                                              Last Night, New Day $7.00 Punk, Young British Artists, Abstract     Contemporary                      2008
+           Maurice Braun                                                     On the River $7.00                         Impressionism           Modern         Circa 1930 - 1939
+           Ruth Bernhard                                                    Classic Torso $7.00                               Realism         Post-War                      1952
+           Matt Mullican                                         REPRESENT THE WORK, Logo $7.00                            Conceptual     Contemporary                      2020
+          Richard Tuttle                                                      Trans Asian $7.00                       Post-Minimalism     Contemporary                      1993
+           Ruth Bernhard                                                        Creation  $7.00                               Realism           Modern                      1936
+        Douglas Kirkland                                            Audrey Hepburn, Paris $7.00                               Realism         Post-War                      1965
+      James A. Fetherolf                                                  Canadian Spring $7.00                               Realism         Post-War Second Half 20th Century 
+           Tom Otterness                                                       Elijah Cup $7.00                        Social Realism     Contemporary                      1994
+          Lucas  Samaras                                                          Platter $7.00                            Surrealism     Contemporary                      1996
+            Flip Schulke                                                   Ali Underwater $7.00                               Realism           Modern     1961, printed in 2010
+          Horst P. Horst                                             Nails In Technicolor $7.00                               Realism           Modern                      1941
+           Thomas Struth                        Schönfeldstrasse (Bronze-Reiter), München $7.00                               Realism         Post-War                      1984
+           Ruth Bernhard                                                   Perspective II $7.00                               Realism         Post-War                      1967
+                 Al Held                                                         Fly Away $7.00                Abstract Expressionism     Contemporary                      1992
+           Thomas Struth                                Yamaguchi, Landscape with Garages $7.00                               Realism         Post-War                      1986
+
+Common bottom-tier patterns:
+Movement:
+movement_clean
+Realism          94
+Abstract         78
+Expressionism    54
+Pop Art          47
+Conceptual       25
+Period:
+period_clean
+Contemporary        188
+Post-War            163
+Modern               27
+19th Century          5
+[missing period]      1
+Signed:
+signed_flag
+Signed      282
+Unsigned    102
+
+Interpretation: Compare this list against the top 5%: the story is not just what expensive works have, but what low-priced works also have without becoming expensive.
+
+================================================================================
+7. Explainability Ranking
+================================================================================
+   factor association_score               method
+   artist            0.9262          eta squared
+ movement            0.1094          eta squared
+   period            0.0445          eta squared
+      age            0.0395 absolute correlation
+signature            0.0066          eta squared
+
+Interpretation: The strongest apparent association is artist; the weakest is signature. These scores are simple exploratory signals, not prediction-model evidence.
+
+================================================================================
+Final Conclusion
+================================================================================
+Exploratory ranking: artist > movement > period > age > signature
+Final conclusion: age alone does not appear to explain value well in this dataset. The stronger story is that price is shaped by artist identity and movement-period context, while signature and condition add nuance but do not fully explain the expensive tail.
