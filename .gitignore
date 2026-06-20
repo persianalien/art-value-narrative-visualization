@@ -10,3 +10,10 @@ __pycache__/
 *.avi
 *.webm
 Applicatio.pdf
+__pycache__/
+*.pyc
+venv/
+.env
+.DS_Store
+
+0613AIGC_Ali/
