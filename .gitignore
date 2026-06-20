@@ -1,19 +1,16 @@
-0613AIGC_Ali/
-0613AIGC_ali/
 venv/
 __pycache__/
-*.py[cod]
+*.pyc
 .DS_Store
-*.mov
 *.mp4
+*.mov
+0613AIGC_Ali/
+
+# Additional local-only files
+0613AIGC_ali/
+*.py[cod]
 *.m4v
 *.avi
 *.webm
 Applicatio.pdf
-__pycache__/
-*.pyc
-venv/
 .env
-.DS_Store
-
-0613AIGC_Ali/

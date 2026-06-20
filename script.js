@@ -152,17 +152,22 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
+function assetPath(src) {
+  if (!src) return null;
+  return src.startsWith("assets/") ? src : `assets/${src}`;
+}
+
 function artworkImage(item) {
   const key = `${normalizeText(item.artist)}|${normalizeText(item.title)}`;
   if (ARTWORK_IMAGE_MAP.has(key)) {
-    return ARTWORK_IMAGE_MAP.get(key);
+    return assetPath(ARTWORK_IMAGE_MAP.get(key));
   }
 
   const title = normalizeText(item.title);
   for (const [mappedKey, src] of ARTWORK_IMAGE_MAP.entries()) {
     const [, mappedTitle] = mappedKey.split("|");
     if (title && (title.includes(mappedTitle) || mappedTitle.includes(title))) {
-      return src;
+      return assetPath(src);
     }
   }
   return null;
@@ -401,7 +406,7 @@ function renderAgeSculptures(summary) {
       .map(
         artwork => `
           <figure class="time-art-frame">
-            <img src="${escapeHtml(artwork.src)}" alt="${escapeHtml(artwork.title)} by ${escapeHtml(artwork.artist)}" loading="lazy">
+            <img src="${escapeHtml(assetPath(artwork.src))}" alt="${escapeHtml(artwork.title)} by ${escapeHtml(artwork.artist)}" loading="lazy">
             <figcaption>
               <strong>${escapeHtml(artwork.title)}</strong>
               <span>${escapeHtml(artwork.artist)}</span>

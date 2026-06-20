@@ -1,6 +1,6 @@
 window.ART_STORY_DATA = {
   "summary": {
-    "generated_on": "2026-06-13",
+    "generated_on": "2026-06-20",
     "record_count": 754,
     "mean_price": 195.18,
     "mean_label": "$195.18",
